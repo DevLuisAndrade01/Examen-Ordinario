@@ -1,0 +1,12 @@
+C:\Carpeta 24889\Examen Ordinario\Examen Ordinario\bin\Debug\Examen Ordinario.exe.config
+C:\Carpeta 24889\Examen Ordinario\Examen Ordinario\bin\Debug\Examen Ordinario.exe
+C:\Carpeta 24889\Examen Ordinario\Examen Ordinario\bin\Debug\Examen Ordinario.pdb
+C:\Carpeta 24889\Examen Ordinario\Examen Ordinario\bin\Debug\Examen Ordinario.xml
+C:\Carpeta 24889\Examen Ordinario\Examen Ordinario\obj\Debug\Examen Ordinario.vbprojAssemblyReference.cache
+C:\Carpeta 24889\Examen Ordinario\Examen Ordinario\obj\Debug\Examen_Ordinario.Form1.resources
+C:\Carpeta 24889\Examen Ordinario\Examen Ordinario\obj\Debug\Examen_Ordinario.Resources.resources
+C:\Carpeta 24889\Examen Ordinario\Examen Ordinario\obj\Debug\Examen Ordinario.vbproj.GenerateResource.cache
+C:\Carpeta 24889\Examen Ordinario\Examen Ordinario\obj\Debug\Examen Ordinario.vbproj.CoreCompileInputs.cache
+C:\Carpeta 24889\Examen Ordinario\Examen Ordinario\obj\Debug\Examen Ordinario.exe
+C:\Carpeta 24889\Examen Ordinario\Examen Ordinario\obj\Debug\Examen Ordinario.xml
+C:\Carpeta 24889\Examen Ordinario\Examen Ordinario\obj\Debug\Examen Ordinario.pdb
